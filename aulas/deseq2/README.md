@@ -604,9 +604,9 @@ summary(resultados)
 
 DEGs <- subset(
   resultados_df,
-  !is.na(padj) &
-    padj < 0.05 &
-    abs(log2FoldChange) >= 1
+  !is.na(padj) & #Verifica se o valor de padj não é ausente (NA)
+    padj < 0.05 & #Seleciona genes com valor de p ajustado seja inferior a 0,05
+    abs(log2FoldChange) >= 1 #Seleciona genes cuja magnitude da variação da expressão seja igual ou superior a 1 na escala log2
 )
 
 # Visualizar os DEGs
