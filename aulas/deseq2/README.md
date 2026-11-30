@@ -521,7 +521,7 @@ summary(resultados)
 resultados_df <- as.data.frame(resultados)
 resultados_df
 
-
+#resultado vai para o wsl
 write.csv(resultados_df,"resultados_DESeq2_all.csv",row.names = TRUE)
 
 ## O argumento alpha = 0.05 foi definido de modo que o resumo utiliza esse limiar.
