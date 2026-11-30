@@ -189,8 +189,9 @@ dim(metadata)
 # Essa variável representa as condições experimentais
 # que serão comparadas pelo DESeq2.
 class(metadata$Group)
-# "character"
-metadata$Group <- factor(metadata$Group)
+# "character" #valores como textos. Não considera que sejam categorias com níveis definidos
+
+metadata$Group <- factor(metadata$Group) #representam grupos ou classes
 class(metadata$Group)
 # Conferir ordem dos grupos experimentais
 levels(metadata$Group)
