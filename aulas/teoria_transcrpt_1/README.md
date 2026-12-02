@@ -37,7 +37,7 @@ Link: https://www.annualreviews.org/content/journals/10.1146/annurev-biodatasci-
 
 **1.** O que é o transcriptoma de uma célula ou organismo? Por que ele pode variar entre diferentes tecidos ou condições ambientais?
 
-**2.** Qual é a principal diferença entre RNA-seq e técnicas tradicionais de análise da expressão gênica, como o microarray?
+**2.** Qual é a principal diferença entre RNA-seq e técnicas tradicionais de análise da expressão gênica, como o microarray e qPCR?
 
 **3.** Durante um experimento de RNA-seq, por que é necessário realizar a extração e a avaliação da qualidade do RNA antes do sequenciamento? O que poderia acontecer se o RNA estivesse degradado?
 
